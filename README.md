@@ -9,6 +9,7 @@ I'm building my foundation in **C# / .NET** and **SQL**, and I like shipping sma
 | Project | What it is | Stack |
 |---|---|---|
 | [**Sentinel Docs**](https://github.com/Isaiasv45/sentinel-docs) · [live demo](https://ajaia-docs-hrva.onrender.com) | Collaborative document editor: rich text, autosave, .docx/.md import, owner/editor/viewer sharing | Node.js, Express, SQLite, Quill, Render |
+| [**PR Lead Finder**](https://github.com/Isaiasv45/pr-lead-finder) | Finds local businesses with no website, scores them, and auto-generates a personalized demo page, phone screenshot and outreach message for each | Node.js, Overpass API, Playwright, GitHub Actions |
 | [**Isa Calculator**](https://github.com/Isaiasv45/isa-calculator) | Console calculator with input validation and its logic in a unit-tested class library | C#, .NET 8, xUnit, GitHub Actions |
 
 ### 🧰 Tools I use
